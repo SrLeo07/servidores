@@ -1,0 +1,11 @@
+{
+  "name": "servers-page",
+  "services": [
+    {
+      "name": "web",
+      "deploy": {
+        "type": "docker"
+      }
+    }
+  ]
+}

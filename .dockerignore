@@ -1,0 +1,9 @@
+vendor
+node_modules
+.git
+.env
+storage
+bootstrap/cache
+public/storage
+.idea
+.vscode
